@@ -1,0 +1,7 @@
+{
+  "name": "SentiPulse AI",
+  "description": "Enterprise-grade sentiment intelligence platform that transforms raw customer feedback into actionable insights using advanced Generative AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
